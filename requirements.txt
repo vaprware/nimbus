@@ -1,0 +1,8 @@
+# scout — Python deps. Everything else is the standard library.
+mcp        # MCP server framework (FastMCP, bundled in the official SDK)
+
+# System dependency (not pip): ripgrep
+#   Debian/Ubuntu : apt install ripgrep
+#   Fedora        : dnf install ripgrep
+#   Arch          : pacman -S ripgrep
+#   macOS         : brew install ripgrep

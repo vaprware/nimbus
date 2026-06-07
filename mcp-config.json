@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "scout": {
+      "type": "stdio",
+      "command": "/path/to/scout/.venv/bin/python",
+      "args": ["/path/to/scout/scout_mcp.py"],
+      "env": {
+        "SCOUT_ROOT": ""
+      }
+    }
+  }
+}
